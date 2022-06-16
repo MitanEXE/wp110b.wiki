@@ -191,14 +191,26 @@ JavaScript also can be wrote on External, the concept like External CSS. It's a 
 <script src="https://www.github.com"></script> // From URL
 ```
 ## Arrays
-```
 | Code | Function |
 | --- | --- |
 | `array.push(5)` | put "5" into the array as the last element |
-| `` |  |
-| `` |  |
-array.pop() pop the last element out from array
-array.shift() delete the first element of an array
-array.join('a') use "a" character to link the array, ex[1,2,3] >> a1a2a3
-for(i in array), "i" will start from "0" until the end of array. for(o in array)
+| `array.pop()` | pop the last element out from array |
+| `array.shift()` | delete the first element of an array |
+| `array.join('a')` | use "a" character to link the array, ex[1,2,3] >> a1a2a3 |
+## Function
+A JavaScript function is defined with the function keyword, followed by a name, followed by parentheses ().
+Function names can contain letters, digits, underscores, and dollar signs (same rules as variables).
 ```
+function name(parameter1, parameter2, parameter3) {
+  // code to be executed
+}
+```
+There is also Function Return, which is returning the result. The code below is example of Function Return.
+```
+let x = myFunction(4, 3);   // Function is called, return value will end up in x
+
+function myFunction(a, b) {
+  return a * b;             // Function returns the product of a and b
+}
+```
+The result in x will be: `12`
