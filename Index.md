@@ -49,4 +49,7 @@ CSS have two types, there are Linking External CSS and Internal CSS and these be
 <h2 style="color: white; text-align: center">Hello world</h2>
 ```
 2. External CSS
-External CSS mean that the styling is separated and not in the same page.  
+External CSS mean that the styling is separated and not in the same page. When you try to using External CSS, you need to link the CSS File to the Page.
+```
+<link rel="stylesheet" type="text/css" href="style.css">
+```
