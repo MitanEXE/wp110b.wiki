@@ -53,3 +53,104 @@ External CSS mean that the styling is separated and not in the same page. When y
 ```
 <link rel="stylesheet" type="text/css" href="style.css">
 ```
+For example, the file name `style.css` then you link it with link tag and you just simply make the style like this below.
+```
+body{
+    background: #35A9DB;
+    font-family: roboto;
+    text-align: center;
+}
+ 
+h1{
+     color: #fff;
+}
+```
+## Result from CSS
+`index.html`
+```
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Hello World</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<h1>Hello World</h1>
+ 
+	<div class="center">
+		<div class="box box1">box 1</div>
+		<div class="box box2">box 2</div>
+		<div class="box box3">box 3</div>
+		<div class="box box4">box 4</div>
+		<div class="box box5">box 5</div>
+		<div class="box box6">box 6</div>
+		<div class="box box7">box 7</div>
+		<div class="box box8">box 8</div>
+	</div>
+</body>
+</html>
+```
+`style.css`
+```
+body{
+	background: #35A9DB;
+	font-family: roboto;
+	text-align: center;
+}
+
+h1{
+	color: #fff;
+}
+
+.center{
+	margin: 10px auto;
+	width: 1150px;
+}
+
+.box{
+	background: #fcfcfc;
+	padding: 20px;
+	width: 200px;
+	float: left;
+	margin: 20px;
+	height: 200px;
+}
+
+.box1{
+	border-radius: 10px 10px 10px 10px;
+}
+
+
+.box2{
+	border-radius: 40px 20px 60px 90px;
+}
+
+.box3{
+	border-radius: 2px 140px 20px 60px;
+}
+
+.box3{
+	border-radius: 20px 10px 80px 10px;
+}
+
+.box4{
+	border-radius: 0px 50px 0px 50px;
+}
+
+.box5{
+	border-radius: 0px 0px 0px 0px;
+}
+
+.box6{
+	border-radius: 100%;
+}
+
+.box7{
+	border-radius: 40px 10px;
+}
+
+.box8{
+	border-radius: 10px 10px 50% 50%;
+}
+```
+![image](https://user-images.githubusercontent.com/59639861/174131876-d309da3d-0d42-4298-90ed-890281baad3d.png)
