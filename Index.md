@@ -6,7 +6,7 @@ Tag HTML is one of the basic to master this MarkUp Language. Every Tags have dif
 
 ## Tags
 | Tag | Function |
-| ----- | ----- |
+| ---------- | ---------- |
 | `<!– ….–>` | Used to give a comment or description |
 | `<!DOCTYPE html>` | Used to Define document type |
 | `<a>` | Defines an anchor, used to reinforce each other between one HTML document to another HTML document |
