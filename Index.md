@@ -157,8 +157,48 @@ h1{
 ***
 # JavaScript
 Some people say, learning Javascript is difficult, because when you see the results in a web browser, the error message does not appear. This opinion is not true. Because we can see it through the console. 
+## Basics
 ```
 console.log("Hello World!");
 ```
 We can open the Javascript console via Inspect **Element->Console**, the following below is the result from the console
+
 `Hello World!`
+Also, we can add new variables and logical operations when using JavaScript.
+```
+const y = 1;
+console.log(y+1); // Print out "2"
+```
+```
+if('condition') {
+        // If, and Else
+        }
+
+switch('condition'){
+       // Switch Case
+        }
+
+condition ? 'trueCondition':'falseCondition' // Ternary Operation
+```
+## Inline & External Code
+JavaScript also can be wrote on inline code, for example:
+```
+<a href="#" onclick="alert('Yey!')">Click Me!</a>
+```
+JavaScript also can be wrote on External, the concept like External CSS. It's a little bit different, because we need tag `script`. 
+```
+<script src="test.js"></script> // Local
+<script src="https://www.github.com"></script> // From URL
+```
+## Arrays
+```
+| Code | Function |
+| --- | --- |
+| `array.push(5)` | put "5" into the array as the last element |
+| `` |  |
+| `` |  |
+array.pop() pop the last element out from array
+array.shift() delete the first element of an array
+array.join('a') use "a" character to link the array, ex[1,2,3] >> a1a2a3
+for(i in array), "i" will start from "0" until the end of array. for(o in array)
+```
