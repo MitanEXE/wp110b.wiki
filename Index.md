@@ -34,7 +34,7 @@ Attributes are additional information used in the opening tag. this information 
   <title></title>
 </head>
 <body>
-  <h2 align="center">Pengenalalan atribut HTML</h2>
+  <h2 align="center">Attribute on HTML</h2>
 </body>
 </html>
 ```
