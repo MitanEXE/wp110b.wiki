@@ -38,3 +38,15 @@ Attributes are additional information used in the opening tag. this information 
 </body>
 </html>
 ```
+***
+
+# CSS
+CSS stands for cascading style sheets, which is the language used to determine the appearance and format of web pages. With CSS, you can set the font type, text color, and page background.
+CSS is used in conjunction with markup languages, such as HTML and XML to build an attractive and functional website that works.
+CSS have two types, there are Linking External CSS and Internal CSS and these below is the examples.
+1. Internal CSS
+```
+<h2 style="color: white; text-align: center">Hello world</h2>
+```
+2. External CSS
+External CSS mean that the styling is separated and not in the same page.  
