@@ -27,7 +27,7 @@ Tag HTML is one of the basic to master this MarkUp Language. Every Tags have dif
 | `<li>` | Define list |
 
 ## Attribute
-Attributes are additional information used in the opening tag. this information can be in the form of instructions for applying color effects, thickness, etc. Attribute usually has 2 parts, namely name and value, can be written `name="value"`. writing the value is enclosed in two quotation marks (can be used in single or double quotes). The following is an example of writing attributes in HTML:
+Attributes are additional information used in the opening tag. this information can be in the form of instructions for applying color effects, thickness, etc. Attribute usually has 2 parts, namely name and value, can be written **name="value"**. writing the value is enclosed in two quotation marks (can be used in single or double quotes). The following is an example of writing attributes in HTML:
 ```
 <html>
 <head>
@@ -154,3 +154,11 @@ h1{
 }
 ```
 ![image](https://user-images.githubusercontent.com/59639861/174131876-d309da3d-0d42-4298-90ed-890281baad3d.png)
+***
+# JavaScript
+Some people say, learning Javascript is difficult, because when you see the results in a web browser, the error message does not appear. This opinion is not true. Because we can see it through the console. 
+```
+console.log("Hello World!");
+```
+We can open the Javascript console via Inspect **Element->Console**, the following below is the result from the console
+`Hello World!`
