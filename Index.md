@@ -1,6 +1,6 @@
 # HTML
 All HTML Document must start with declaration : `<!DOCTYPE html>`  
-This declaration only appear once, at the top page HTML.
+This declaration only appear once, and it appear at the top page HTML.
 
 ## Tags
 Tag HTML is one of the basic to master this MarkUp Language. Every Tags have different result, as you can see this below are some of Tags that often being used.
