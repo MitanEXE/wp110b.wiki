@@ -2,11 +2,11 @@
 All HTML Document must start with declaration : <!DOCTYPE html>
 This declaration only appear on the top page HTML.
 
+## Tags
 Tag HTML is one of the basic to master this MarkUp Language. Every Tags have different result, as you can see this below are some of Tags that often being used.
 
-## Tags
 | Tag | Function |
-| ---------- | ---------- |
+| --- | --- |
 | `<!– ….–>` | Used to give a comment or description |
 | `<!DOCTYPE html>` | Used to Define document type |
 | `<a>` | Defines an anchor, used to reinforce each other between one HTML document to another HTML document |
@@ -26,5 +26,15 @@ Tag HTML is one of the basic to master this MarkUp Language. Every Tags have dif
 | `<ul>` | Defines a list in bullet format |
 | `<li>` | Define list |
 
-
-
+## Attribute
+Attributes are additional information used in the opening tag. this information can be in the form of instructions for applying color effects, thickness, etc. Attribute usually has 2 parts, namely name and value, can be written `name="value"`. writing the value is enclosed in two quotation marks (can be used in single or double quotes). The following is an example of writing attributes in HTML:
+```
+<html>
+<head>
+  <title></title>
+</head>
+<body>
+  <h2 align="center">Pengenalalan atribut HTML</h2>
+</body>
+</html>
+```
